@@ -1,0 +1,920 @@
+{
+	"info": {
+		"_postman_id": "c1a2b3c4-d5e6-4789-9abc-0123456789ab",
+		"name": "Kigali Clinic Quiz",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "Step 0 - Seed Data",
+			"item": [
+				{
+					"name": "Create Office 101",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"name\": \"Cardiology Office\",\n  \"officeNumber\": 101\n}"
+						},
+						"url": {
+							"raw": "http://localhost:8082/api/offices/save",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8082",
+							"path": [
+								"api",
+								"offices",
+								"save"
+							]
+						}
+					}
+				},
+				{
+					"name": "Create Office 102",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"name\": \"Pediatrics Office\",\n  \"officeNumber\": 102\n}"
+						},
+						"url": {
+							"raw": "http://localhost:8082/api/offices/save",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8082",
+							"path": [
+								"api",
+								"offices",
+								"save"
+							]
+						}
+					}
+				},
+				{
+					"name": "Create Office 103",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"name\": \"Dermatology Office\",\n  \"officeNumber\": 103\n}"
+						},
+						"url": {
+							"raw": "http://localhost:8082/api/offices/save",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8082",
+							"path": [
+								"api",
+								"offices",
+								"save"
+							]
+						}
+					}
+				},
+				{
+					"name": "Create Specialization - Cardiology",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"name\": \"Cardiology\"\n}"
+						},
+						"url": {
+							"raw": "http://localhost:8082/api/specializations/save",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8082",
+							"path": [
+								"api",
+								"specializations",
+								"save"
+							]
+						}
+					}
+				},
+				{
+					"name": "Create Specialization - Pediatrics",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"name\": \"Pediatrics\"\n}"
+						},
+						"url": {
+							"raw": "http://localhost:8082/api/specializations/save",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8082",
+							"path": [
+								"api",
+								"specializations",
+								"save"
+							]
+						}
+					}
+				},
+				{
+					"name": "Create Specialization - Dermatology",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"name\": \"Dermatology\"\n}"
+						},
+						"url": {
+							"raw": "http://localhost:8082/api/specializations/save",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8082",
+							"path": [
+								"api",
+								"specializations",
+								"save"
+							]
+						}
+					}
+				},
+				{
+					"name": "Create Specialization - Neurology",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"name\": \"Neurology\"\n}"
+						},
+						"url": {
+							"raw": "http://localhost:8082/api/specializations/save",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8082",
+							"path": [
+								"api",
+								"specializations",
+								"save"
+							]
+						}
+					}
+				},
+				{
+					"name": "Create Doctor 1",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"firstName\": \"Jean\",\n  \"lastName\": \"Mugisha\",\n  \"dateOfBirth\": \"1980-01-15\",\n  \"office\": {\n    \"id\": \"OFFICE_101_ID\"\n  }\n}"
+						},
+						"url": {
+							"raw": "http://localhost:8082/api/doctors/save",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8082",
+							"path": [
+								"api",
+								"doctors",
+								"save"
+							]
+						}
+					}
+				},
+				{
+					"name": "Create Doctor 2",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"firstName\": \"Paul\",\n  \"lastName\": \"Habimana\",\n  \"dateOfBirth\": \"1983-05-20\",\n  \"office\": {\n    \"id\": \"OFFICE_102_ID\"\n  }\n}"
+						},
+						"url": {
+							"raw": "http://localhost:8082/api/doctors/save",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8082",
+							"path": [
+								"api",
+								"doctors",
+								"save"
+							]
+						}
+					}
+				},
+				{
+					"name": "Create Doctor 3",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"firstName\": \"Eric\",\n  \"lastName\": \"Kagabo\",\n  \"dateOfBirth\": \"1979-11-10\",\n  \"office\": {\n    \"id\": \"OFFICE_103_ID\"\n  }\n}"
+						},
+						"url": {
+							"raw": "http://localhost:8082/api/doctors/save",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8082",
+							"path": [
+								"api",
+								"doctors",
+								"save"
+							]
+						}
+					}
+				},
+				{
+					"name": "Assign Specialization to Doctor 1",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8082/api/doctors/DOCTOR_1_ID/specialization/CARDIOLOGY_ID",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8082",
+							"path": [
+								"api",
+								"doctors",
+								"DOCTOR_1_ID",
+								"specialization",
+								"CARDIOLOGY_ID"
+							]
+						}
+					}
+				},
+				{
+					"name": "Assign Second Specialization to Doctor 1",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8082/api/doctors/DOCTOR_1_ID/specialization/PEDIATRICS_ID",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8082",
+							"path": [
+								"api",
+								"doctors",
+								"DOCTOR_1_ID",
+								"specialization",
+								"PEDIATRICS_ID"
+							]
+						}
+					}
+				},
+				{
+					"name": "Assign Specialization to Doctor 2",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8082/api/doctors/DOCTOR_2_ID/specialization/DERMATOLOGY_ID",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8082",
+							"path": [
+								"api",
+								"doctors",
+								"DOCTOR_2_ID",
+								"specialization",
+								"DERMATOLOGY_ID"
+							]
+						}
+					}
+				},
+				{
+					"name": "Create Patient 1 - Uwase",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"firstName\": \"Alice\",\n  \"lastName\": \"Uwase\",\n  \"dateOfBirth\": \"1995-03-12\"\n}"
+						},
+						"url": {
+							"raw": "http://localhost:8082/api/patients/save",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8082",
+							"path": [
+								"api",
+								"patients",
+								"save"
+							]
+						}
+					}
+				},
+				{
+					"name": "Create Patient 2 - Uwase",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"firstName\": \"Diane\",\n  \"lastName\": \"Uwase\",\n  \"dateOfBirth\": \"1998-07-25\"\n}"
+						},
+						"url": {
+							"raw": "http://localhost:8082/api/patients/save",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8082",
+							"path": [
+								"api",
+								"patients",
+								"save"
+							]
+						}
+					}
+				},
+				{
+					"name": "Create Patient 3",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"firstName\": \"Claude\",\n  \"lastName\": \"Ndayisaba\",\n  \"dateOfBirth\": \"1990-10-18\"\n}"
+						},
+						"url": {
+							"raw": "http://localhost:8082/api/patients/save",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8082",
+							"path": [
+								"api",
+								"patients",
+								"save"
+							]
+						}
+					}
+				},
+				{
+					"name": "Create Patient 4",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"firstName\": \"Grace\",\n  \"lastName\": \"Mukamana\",\n  \"dateOfBirth\": \"2001-04-05\"\n}"
+						},
+						"url": {
+							"raw": "http://localhost:8082/api/patients/save",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8082",
+							"path": [
+								"api",
+								"patients",
+								"save"
+							]
+						}
+					}
+				},
+				{
+					"name": "Create Patient 5",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"firstName\": \"Patrick\",\n  \"lastName\": \"Bizimana\",\n  \"dateOfBirth\": \"1993-12-30\"\n}"
+						},
+						"url": {
+							"raw": "http://localhost:8082/api/patients/save",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8082",
+							"path": [
+								"api",
+								"patients",
+								"save"
+							]
+						}
+					}
+				},
+				{
+					"name": "Create Appointment 1",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"appointmentDate\": \"2026-10-05\",\n  \"reason\": \"Heart Checkup\",\n  \"status\": \"SCHEDULED\",\n  \"doctor\": {\"id\": \"DOCTOR_1_ID\"},\n  \"patient\": {\"id\": \"PATIENT_1_ID\"}\n}"
+						},
+						"url": {
+							"raw": "http://localhost:8082/api/appointments/save",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8082",
+							"path": [
+								"api",
+								"appointments",
+								"save"
+							]
+						}
+					}
+				}
+			]
+		},
+		{
+			"name": "Part A - Derived Queries",
+			"item": [
+				{
+					"name": "A1 - Find patients by last name",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8082/api/patients/by-last-name?lastName=uwase",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8082",
+							"path": [
+								"api",
+								"patients",
+								"by-last-name"
+							],
+							"query": [
+								{
+									"key": "lastName",
+									"value": "uwase"
+								}
+							]
+						}
+					}
+				},
+				{
+					"name": "A2 - Appointments by status",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8082/api/appointments/by-status?status=SCHEDULED",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8082",
+							"path": [
+								"api",
+								"appointments",
+								"by-status"
+							],
+							"query": [
+								{
+									"key": "status",
+									"value": "SCHEDULED"
+								}
+							]
+						}
+					}
+				},
+				{
+					"name": "A3 - Appointments in a date range",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8082/api/appointments/between?start=2026-10-01&end=2026-10-31",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8082",
+							"path": [
+								"api",
+								"appointments",
+								"between"
+							],
+							"query": [
+								{
+									"key": "start",
+									"value": "2026-10-01"
+								},
+								{
+									"key": "end",
+									"value": "2026-10-31"
+								}
+							]
+						}
+					}
+				},
+				{
+					"name": "A4 - No double booking (Conflict 409 test)",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"appointmentDate\": \"2026-10-05\",\n  \"reason\": \"Double booking test\",\n  \"status\": \"SCHEDULED\",\n  \"doctor\": {\"id\": \"DOCTOR_1_ID\"},\n  \"patient\": {\"id\": \"PATIENT_2_ID\"}\n}"
+						},
+						"url": {
+							"raw": "http://localhost:8082/api/appointments/save",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8082",
+							"path": [
+								"api",
+								"appointments",
+								"save"
+							]
+						}
+					}
+				}
+			]
+		},
+		{
+			"name": "Part B - JPQL with Joins",
+			"item": [
+				{
+					"name": "B1 - Doctors by specialization",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8082/api/doctors/by-specialization?name=cardiology",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8082",
+							"path": [
+								"api",
+								"doctors",
+								"by-specialization"
+							],
+							"query": [
+								{
+									"key": "name",
+									"value": "cardiology"
+								}
+							]
+						}
+					}
+				},
+				{
+					"name": "B2 - Doctors without an office",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8082/api/doctors/without-office",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8082",
+							"path": [
+								"api",
+								"doctors",
+								"without-office"
+							]
+						}
+					}
+				},
+				{
+					"name": "B3 - Specializations nobody offers",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8082/api/specializations/unused",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8082",
+							"path": [
+								"api",
+								"specializations",
+								"unused"
+							]
+						}
+					}
+				},
+				{
+					"name": "B4 - Patients of a doctor",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8082/api/patients/of-doctor/DOCTOR_1_ID",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8082",
+							"path": [
+								"api",
+								"patients",
+								"of-doctor",
+								"DOCTOR_1_ID"
+							]
+						}
+					}
+				}
+			]
+		},
+		{
+			"name": "Part C - Aggregates & Bulk Updates",
+			"item": [
+				{
+					"name": "C1 - Appointments per status",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8082/api/appointments/stats/by-status",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8082",
+							"path": [
+								"api",
+								"appointments",
+								"stats",
+								"by-status"
+							]
+						}
+					}
+				},
+				{
+					"name": "C2 - Frequent patients",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8082/api/patients/frequent?min=3",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8082",
+							"path": [
+								"api",
+								"patients",
+								"frequent"
+							],
+							"query": [
+								{
+									"key": "min",
+									"value": "3"
+								}
+							]
+						}
+					}
+				},
+				{
+					"name": "C3 - Busiest office",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8082/api/offices/busiest",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8082",
+							"path": [
+								"api",
+								"offices",
+								"busiest"
+							]
+						}
+					}
+				},
+				{
+					"name": "C4 - Doctor is absent",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8082/api/appointments/cancel-day?doctorId=DOCTOR_1_ID&date=2026-10-20",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8082",
+							"path": [
+								"api",
+								"appointments",
+								"cancel-day"
+							],
+							"query": [
+								{
+									"key": "doctorId",
+									"value": "DOCTOR_1_ID"
+								},
+								{
+									"key": "date",
+									"value": "2026-10-20"
+								}
+							]
+						}
+					}
+				}
+			]
+		},
+		{
+			"name": "Bonus",
+			"item": [
+				{
+					"name": "Bonus 1 - Appointments page by page",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8082/api/appointments/page?page=0&size=5&sort=appointmentDate,desc",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8082",
+							"path": [
+								"api",
+								"appointments",
+								"page"
+							],
+							"query": [
+								{
+									"key": "page",
+									"value": "0"
+								},
+								{
+									"key": "size",
+									"value": "5"
+								},
+								{
+									"key": "sort",
+									"value": "appointmentDate,desc"
+								}
+							]
+						}
+					}
+				},
+				{
+					"name": "Bonus 2 - Clean old cancellations",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8082/api/appointments/cancelled-before?date=2026-10-15",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8082",
+							"path": [
+								"api",
+								"appointments",
+								"cancelled-before"
+							],
+							"query": [
+								{
+									"key": "date",
+									"value": "2026-10-15"
+								}
+							]
+						}
+					}
+				}
+			]
+		}
+	]
+}
+
